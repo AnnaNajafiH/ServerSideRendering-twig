@@ -16,7 +16,6 @@ document.addEventListener("DOMContentLoaded", () => {
             if (isMatch) hasVisible= true;
         });
         
-        // Only change noResultMsg display if it exists
         if (noResultMsg) {
             noResultMsg.style.display = hasVisible ? "none" :"block";
         }
