@@ -1,0 +1,30 @@
+.btn {
+  display: inline-block;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  color: white;
+  background-color: var(--bg);
+  width: 100px;
+}
+
+.btn:hover {
+  background-color: var(--bg-dark);
+}
+
+.create-btn {
+  background-color: var(--bg-success);
+}
+
+.edit-btn {
+  background-color: var(--bg-warning);
+}
+
+.delete-btn{
+    background-color: var(--bg-danger);
+}

@@ -1,0 +1,33 @@
+{% extends "layout.twig" %}
+
+{% block body %}
+<div class="container">
+    <h1>{{title}}</h1>
+<div class="button-input">
+    <a href="/users/new" class="btn create-btn">Create User</a>
+    <input type="text" class="searchInput" id="searchInput">
+</div>
+<div class="grid-user">
+    {% if users %}
+        {% for user in users %}
+            <div class="user-card">
+                <img src="{{user.image}}" alt="{{user.name}}">
+                <h2>{{user.name}} </h2>
+                <p>Email: {{user.email}}</p>
+                <p>Address: {{user.address}}</p>
+                <p>Info: {{user.info}}</p>
+                <div class="buttons-group">
+                    <a href="/users/{{user._id}}" class="btn">Details</a>
+                    <a href="/users/{{user._id}}/edit" class="btn edit-btn">Edit</a>
+                    <form action="/users/{{user._id}}?_method=DELETE" method="POST">
+                        <button type="submit" class="btn delete-btn">Delete</button>
+                    </form>
+                </div>
+            </div>
+        {% endfor %}
+    {% endif %}
+    <div class="noResult-message" id="noResultMessage" style="display:none">No User Found</div>
+</div>
+
+</div>
+{% endblock %}

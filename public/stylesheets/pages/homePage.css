@@ -1,0 +1,25 @@
+.home-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px auto;
+    background-color: var(--bg-light);
+}
+
+
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+
+.feature-section{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+

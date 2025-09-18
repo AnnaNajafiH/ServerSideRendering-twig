@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/stylesheets/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body style="margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; min-height: 100vh;">
+    <!-- Sidebar Navigation -->
+    <div style="width: 250px; background-color: #2c3e50; color: white; height: 100vh; position: fixed; left: 0; top: 0; box-shadow: 2px 0 5px rgba(0,0,0,0.2);">
+      <!-- Logo/Brand area -->
+      <div style="padding: 20px; text-align: center; border-bottom: 1px solid #34495e;">
+        <h2 style="margin: 0; font-size: 24px;">Phywe</h2>
+        <p style="margin: 5px 0 0; font-size: 14px; color: #bdc3c7;">User Management</p>
+      </div>
+      
+      <!-- Navigation Links -->
+      <nav style="padding: 20px 0;">
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          <li style="margin-bottom: 5px;">
+            <a href="/" style="padding: 12px 20px; display: block; color: white; text-decoration: none; transition: background 0.3s;">
+              <i class="fas fa-home" style="margin-right: 10px;"></i> Home
+            </a>
+          </li>
+          <li style="margin-bottom: 5px;">
+            <a href="/users" style="padding: 12px 20px; display: block; color: white; text-decoration: none; transition: background 0.3s;">
+              <i class="fas fa-users" style="margin-right: 10px;"></i> Users
+            </a>
+          </li>
+          <li style="margin-bottom: 5px;">
+            <a href="/users/new" style="padding: 12px 20px; display: block; color: white; text-decoration: none; transition: background 0.3s;">
+              <i class="fas fa-user-plus" style="margin-right: 10px;"></i> Create User
+            </a>
+          </li>
+        </ul>
+      </nav>
+      
+      <!-- Footer in sidebar -->
+      <div style="position: absolute; bottom: 20px; width: 100%; text-align: center; font-size: 12px; color: #95a5a6;">
+        &copy; {{"now" | date("Y")}} Phywe. All rights reserved.
+      </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div style="margin-left: 250px; flex: 1; padding: 20px; background-color: #f5f5f5; min-height: 100vh;">
+      <main>
+        {% block body %}
+        {% endblock %}
+      </main>
+    </div>
+    
+    <script src="/javascripts/search.js"></script>
+  </body>
+</html>
+
+

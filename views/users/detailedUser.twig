@@ -1,0 +1,26 @@
+{% extends "layout.twig" %}
+
+{% block body %}
+{% if error %}
+    <p>{{error}} </p>
+{% endif %}
+{% if user %}
+<div class="user-container">
+    <div class="user-card">
+                <img src="{{user.image}}" alt="{{user.name}}">
+                <h2>{{user.name}} </h2>
+                <p>Email: {{user.email}}</p>
+                <p>Address: {{user.address}}</p>
+                <p>Info: {{user.info}}</p>
+                <div class="buttons-group">
+                    <a href="/users/new" class="btn create-btn">Create</a>
+                    <a href="/users/{{user._id}}/edit" class="btn edit-btn">Edit</a>
+                    <form action="/users/{{user._id}}?_method=DELETE" method="POST">
+                        <button type="submit" class="btn delete-btn">Delete</button>
+                    </form>
+                </div>
+            </div>
+    </div>
+{% endif %}
+
+{% endblock %}

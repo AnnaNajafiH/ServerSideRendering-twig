@@ -1,0 +1,10 @@
+:root{
+    --bg:rgb(94, 94, 184);
+    --bg-dark:blue;
+    --bg-light:rgb(237, 237, 240);
+    --bg-success:rgb(59, 130, 59);
+    --bg-warning:rgb(190, 190, 89);
+    --bg-danger:rgb(172, 56, 56);
+    --text:black;
+    --text-light:gray;
+}
